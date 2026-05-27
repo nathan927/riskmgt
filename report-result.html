@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>風險可控性評估報告 | 信貸智庫</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #0a0a0a;
+            font-family: system-ui, -apple-system, 'Microsoft YaHei', 'Microsoft JhengHei', sans-serif;
+            color: #e2e8f0;
+        }
+
+        /* 頂部工具欄 */
+        .toolbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(180deg, #1a1a2e, #0a0a0a);
+            border-bottom: 1px solid rgba(240, 216, 117, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 2rem;
+            z-index: 1000;
+        }
+
+        .toolbar-left {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .back-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: #e2e8f0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .toolbar-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #f0d875;
+        }
+
+        .toolbar-actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.25rem;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .btn-copy {
+            background: rgba(255, 255, 255, 0.1);
+            color: #e2e8f0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-copy:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .btn-download {
+            background: linear-gradient(135deg, #f0d875, #e6c45a);
+            color: #0a0a0a;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(240, 216, 117, 0.4);
+        }
+
+        /* 主內容區 */
+        .main-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 80px 2rem 4rem;
+        }
+
+        .report-container {
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.8), rgba(10, 10, 10, 0.9));
+            border: 1px solid rgba(240, 216, 117, 0.15);
+            border-radius: 16px;
+            padding: 3rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+        }
+
+        .report-header-info {
+            background: rgba(240, 216, 117, 0.05);
+            border: 1px solid rgba(240, 216, 117, 0.2);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .report-header-info p {
+            margin: 0.5rem 0;
+            font-size: 0.95rem;
+            color: #94a3b8;
+        }
+
+        .report-header-info strong {
+            color: #e2e8f0;
+        }
+
+        /* 報告內容樣式 */
+        .report-content h2 {
+            color: #f0d875;
+            font-size: 1.3rem;
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid rgba(240, 216, 117, 0.2);
+        }
+
+        .report-content h3 {
+            color: #60a5fa;
+            font-size: 1.1rem;
+            margin: 1.5rem 0 0.75rem;
+        }
+
+        .report-content p {
+            color: #cbd5e1;
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .report-content ul,
+        .report-content ol {
+            margin: 1rem 0;
+            padding-left: 1.5rem;
+        }
+
+        .report-content li {
+            color: #cbd5e1;
+            margin: 0.5rem 0;
+            line-height: 1.6;
+        }
+
+        .report-content table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .report-content th,
+        .report-content td {
+            padding: 0.75rem 1rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+        }
+
+        .report-content th {
+            background: rgba(240, 216, 117, 0.1);
+            color: #f0d875;
+            font-weight: 600;
+        }
+
+        .report-content td {
+            color: #cbd5e1;
+        }
+
+        .report-content blockquote {
+            border-left: 3px solid #f0d875;
+            padding-left: 1rem;
+            margin: 1rem 0;
+            color: #94a3b8;
+            font-style: italic;
+        }
+
+        /* 署名區 */
+        .report-signature {
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+            color: #94a3b8;
+        }
+
+        /* 成功提示 */
+        .success-toast {
+            position: fixed;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(100px);
+            background: #22c55e;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 2000;
+        }
+
+        .success-toast.show {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="toolbar">
+        <div class="toolbar-left">
+            <button class="back-btn" onclick="window.location.href='index.html'">
+                <span>←</span>
+                <span>返回</span>
+            </button>
+            <span class="toolbar-title">風險可控性評估報告</span>
+        </div>
+        <div class="toolbar-actions">
+            <button class="action-btn btn-copy" id="copyBtn">
+                <span>📋</span>
+                <span>複製內容</span>
+            </button>
+            <button class="action-btn btn-download" id="downloadBtn">
+                <span>📄</span>
+                <span>下載 Word</span>
+            </button>
+            <button class="lang-toggle" id="langToggle" aria-label="切換繁簡">
+                <span class="lang-icon">繁</span>
+            </button>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="report-container">
+            <div class="report-content" id="reportContent">
+                <p style="text-align: center; color: #94a3b8;">正在載入報告...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="success-toast" id="toast">已複製到剪貼板</div>
+
+    <script src="js/logger.js"></script>
+    <script src="js/lang-toggle.js"></script>
+    <script src="js/lib/docx.min.js"></script>
+    <script>
+        // 從 localStorage 載入報告
+        const reportMarkdown = localStorage.getItem('generatedReport');
+        const reportData = JSON.parse(localStorage.getItem('reportGenerationData') || '{}');
+
+        if (reportMarkdown) {
+            // 簡單的 Markdown 轉 HTML
+            const html = markdownToHtml(reportMarkdown);
+            document.getElementById('reportContent').innerHTML = html;
+        } else {
+            document.getElementById('reportContent').innerHTML = `
+                <p style="text-align: center; color: #ef4444;">
+                    未找到報告數據。請返回首頁重新生成。
+                </p>
+            `;
+        }
+
+        // Markdown 轉 HTML
+        function markdownToHtml(md) {
+            return md
+                .replace(/^### (.*$)/gim, '<h3>$1</h3>')
+                .replace(/^## (.*$)/gim, '<h2>$1</h2>')
+                .replace(/^# (.*$)/gim, '<h1>$1</h1>')
+                .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                .replace(/\*(.*?)\*/g, '<em>$1</em>')
+                .replace(/^\- (.*$)/gim, '<li>$1</li>')
+                .replace(/\n\n/g, '</p><p>')
+                .replace(/\n/g, '<br>')
+                .replace(/<\/li><br><li>/g, '</li><li>')
+                .replace(/(<li>.*<\/li>)/s, '<ul>$1</ul>')
+                .replace(/\|(.+)\|/g, (match) => {
+                    const cells = match.split('|').filter(c => c.trim());
+                    return '<tr>' + cells.map(c => `<td>${c.trim()}</td>`).join('') + '</tr>';
+                });
+        }
+
+        // 複製功能
+        document.getElementById('copyBtn').addEventListener('click', () => {
+            const content = reportMarkdown || document.getElementById('reportContent').innerText;
+            navigator.clipboard.writeText(content).then(() => {
+                showToast('已複製到剪貼板');
+            });
+        });
+
+        // 下載 Word
+        document.getElementById('downloadBtn').addEventListener('click', async () => {
+            if (!reportMarkdown) {
+                alert('沒有可下載的報告');
+                return;
+            }
+
+            try {
+                // 簡化的 Word 生成
+                const { Document, Packer, Paragraph, TextRun } = window.docx;
+
+                const paragraphs = reportMarkdown.split('\n\n').map(text => {
+                    return new Paragraph({
+                        children: [new TextRun({ text: text.replace(/[#*]/g, ''), size: 24 })]
+                    });
+                });
+
+                const doc = new Document({
+                    sections: [{
+                        properties: {},
+                        children: paragraphs
+                    }]
+                });
+
+                const blob = await Packer.toBlob(doc);
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `${reportData.debtorName || '報告'}_風險評估_${new Date().toISOString().slice(0, 10)}.docx`;
+                a.click();
+                URL.revokeObjectURL(url);
+
+                showToast('Word 文件已下載');
+            } catch (error) {
+                console.error('Word 生成失敗:', error);
+                alert('Word 生成失敗，請使用複製功能');
+            }
+        });
+
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => toast.classList.remove('show'), 2000);
+        }
+    </script>
+
+    <!-- LogSheet Pro 日誌系統 -->
+    <script src="js/log-viewer.js"></script>
+
+    <!-- LogSheet 浮動開啟按鈕 -->
+    <button id="logsheetToggle" onclick="window.LogSheetViewer && window.LogSheetViewer.toggle()" style="position:fixed; bottom:20px; right:20px; width:50px; height:50px; border-radius:50%; 
+               background:linear-gradient(135deg, #f0d875, #e6c45a); border:none; cursor:pointer;
+               box-shadow:0 4px 15px rgba(240,216,117,0.4); z-index:99998; font-size:20px;
+               transition:all 0.3s; display:flex; align-items:center; justify-content:center;"
+        onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'"
+        title="開啟 LogSheet Pro">📋</button>
+</body>
+
+</html>

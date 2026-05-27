@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="銀行貸後管理知識庫及自我Drilling特訓平台 - 專業的授信貸後管理學習系統">
+    <title>信貸智庫 | 專業貸後管理學習平台</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+    <!-- 頂部導航 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-icon">📊</div>
+                <span class="brand-text">信貸智庫</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#" class="nav-link active" data-page="home">
+                    <span class="nav-icon">🏠</span>
+                    <span>首頁</span>
+                </a>
+                <a href="#" class="nav-link" data-page="industry-data">
+                    <span class="nav-icon">🏭</span>
+                    <span>行業</span>
+                </a>
+                <a href="#" class="nav-link" data-page="knowledge">
+                    <span class="nav-icon">📚</span>
+                    <span>知識庫</span>
+                </a>
+                <a href="#" class="nav-link" data-page="drilling">
+                    <span class="nav-icon">🎯</span>
+                    <span>特訓</span>
+                </a>
+                <a href="#" class="nav-link" data-page="checklist">
+                    <span class="nav-icon">✅</span>
+                    <span>清單</span>
+                </a>
+                <a href="#" class="nav-link" data-page="progress">
+                    <span class="nav-icon">📈</span>
+                    <span>進度</span>
+                </a>
+            </div>
+            <button class="theme-toggle" id="themeToggle" aria-label="切換主題">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <button class="lang-toggle" id="langToggle" aria-label="切換繁簡">
+                <span class="lang-icon">繁</span>
+            </button>
+            <button class="nav-toggle" id="navToggle" aria-label="切換選單">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 主內容區域 -->
+    <main class="main-content">
+        <!-- 首頁 -->
+        <section class="page active" id="page-home">
+            <div class="hero-section">
+                <div class="hero-background">
+                    <div class="hero-glow"></div>
+                </div>
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <span class="title-line">風險管理</span>
+                        <span class="title-highlight">知識庫及學習平台</span>
+                    </h1>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="totalKnowledge">104</span>
+                            <span class="stat-label">知識點</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="totalQuestions">100+</span>
+                            <span class="stat-label">練習題</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="totalChecklists">10</span>
+                            <span class="stat-label">檢查清單</span>
+                        </div>
+                    </div>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary btn-lg" data-goto="drilling">
+                            <span>開始特訓</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                        <button class="btn btn-secondary btn-lg" data-goto="knowledge">
+                            <span>瀏覽知識庫</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 四大功能區塊 -->
+            <div class="features-section">
+                <h2 class="section-title">核心功能</h2>
+                <div class="features-grid">
+                    <div class="feature-card featured" data-goto="report-generator-home">
+                        <div class="feature-icon">📝</div>
+                        <h3 class="feature-title">風險評估報告生成器</h3>
+                        <p class="feature-desc">一鍵生成專業風險可控性評估意見，支援 Word 導出</p>
+                        <div class="feature-tags">
+                            <span class="tag tag-highlight">重點功能</span>
+                            <span class="tag">29個行業</span>
+                            <span class="tag">Word導出</span>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-goto="industry-data">
+                        <div class="feature-icon">🏭</div>
+                        <h3 class="feature-title">各行業貸後重點</h3>
+                        <p class="feature-desc">29個行業、800+風險指標，專業風險分析及監測要點</p>
+                        <div class="feature-tags">
+                            <span class="tag">行業分析</span>
+                            <span class="tag">風險指標</span>
+                            <span class="tag">監測重點</span>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-goto="knowledge">
+                        <div class="feature-icon">📚</div>
+                        <h3 class="feature-title">結構化知識庫</h3>
+                        <p class="feature-desc">七大領域、104個知識點，按4級重要性分類，隨時查閱</p>
+                        <div class="feature-tags">
+                            <span class="tag">實地走訪</span>
+                            <span class="tag">財務分析</span>
+                            <span class="tag">風險識別</span>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-goto="drilling">
+                        <div class="feature-icon">🎯</div>
+                        <h3 class="feature-title">Drilling 特訓</h3>
+                        <p class="feature-desc">四種題型、智能推送，基於遺忘曲線的間隔重複學習</p>
+                        <div class="feature-tags">
+                            <span class="tag">情境判斷</span>
+                            <span class="tag">紅旗識別</span>
+                            <span class="tag">案例分析</span>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-goto="checklist">
+                        <div class="feature-icon">✅</div>
+                        <h3 class="feature-title">實戰檢查清單</h3>
+                        <p class="feature-desc">10大類、104項檢查項目，現場可用的數字化清單</p>
+                        <div class="feature-tags">
+                            <span class="tag">走訪準備</span>
+                            <span class="tag">財務核查</span>
+                            <span class="tag">證據留存</span>
+                        </div>
+                    </div>
+                    <div class="feature-card" data-goto="progress">
+                        <div class="feature-icon">📈</div>
+                        <h3 class="feature-title">能力評估追蹤</h3>
+                        <p class="feature-desc">能力雷達圖、弱項定位、個性化學習建議</p>
+                        <div class="feature-tags">
+                            <span class="tag">正確率</span>
+                            <span class="tag">學習時長</span>
+                            <span class="tag">進步趨勢</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 首頁報告生成器區塊 -->
+            <div class="home-report-generator" id="report-generator-home">
+                <div class="report-header">
+                    <div class="report-title-section">
+                        <h2 class="section-title">📝 風險評估報告生成器</h2>
+                        <p class="section-desc">輸入債務人資料，AI 自動生成專業風險可控性評估意見，支援 Word 格式導出</p>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm" id="toggleApiSettings">
+                        <span>⚙️ API 設定</span>
+                    </button>
+                </div>
+
+                <!-- API 設定面板 -->
+                <div class="api-settings-panel hidden" id="apiSettingsPanel">
+                    <div class="api-panel-header">
+                        <h3>AI API 配置</h3>
+                        <span class="api-status" id="apiStatus">未配置</span>
+                    </div>
+
+                    <!-- 主要設定網格 -->
+                    <div class="api-settings-grid">
+                        <div class="form-group">
+                            <label for="apiProvider">選擇供應商</label>
+                            <select id="apiProvider">
+                                <option value="">請選擇</option>
+                                <option value="antigravity">⭐ Antigravity (Google OAuth)</option>
+                                <option value="openrouter">🔥 OpenRouter (推薦)</option>
+                                <option value="gemini">Google Gemini</option>
+                                <option value="openai">OpenAI</option>
+                                <option value="claude">Anthropic Claude</option>
+                                <option value="deepseek">DeepSeek</option>
+                                <option value="nvidia">NVIDIA NIM</option>
+                                <option value="kimi">KIMI (月之暗面)</option>
+                                <option value="custom">🔧 自定義 API</option>
+                            </select>
+                            <small class="provider-help" style="color:#888; display:block; margin-top:8px;">
+                                💡 推薦：OpenRouter（支援多模型）| Google Gemini（免費 API Key）| Antigravity（免費額度）
+                            </small>
+                        </div>
+                        <div class="form-group">
+                            <label for="apiModel">模型名稱 <small style="color:#888">(自由輸入)</small></label>
+                            <input type="text" id="apiModel" placeholder="例如: gpt-4o, claude-3-opus, gemini-pro"
+                                list="modelSuggestions">
+                            <datalist id="modelSuggestions">
+                                <option value="gpt-4o"></option>
+                                <option value="gpt-4-turbo"></option>
+                                <option value="claude-3-5-sonnet-20241022"></option>
+                                <option value="claude-3-opus-20240229"></option>
+                                <option value="gemini-2.0-flash"></option>
+                                <option value="gemini-1.5-pro"></option>
+                                <option value="deepseek-chat"></option>
+                                <option value="deepseek-reasoner"></option>
+                                <option value="anthropic/claude-3.5-sonnet"></option>
+                                <option value="openai/gpt-4o"></option>
+                                <option value="google/gemini-pro-1.5"></option>
+                            </datalist>
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="apiKey">API Key</label>
+                            <div class="api-key-input-group">
+                                <input type="password" id="apiKey" placeholder="輸入 API Key">
+                                <button type="button" class="btn btn-sm" id="toggleApiKeyVisibility">👁️</button>
+                            </div>
+                        </div>
+
+                        <!-- Base URL 設定 -->
+                        <div class="form-group full-width" id="baseUrlSettings">
+                            <label for="customBaseUrl">Base URL <small style="color:#888">(可選，覆蓋默認端點)</small></label>
+                            <input type="text" id="customBaseUrl" placeholder="例如: https://integrate.api.nvidia.com/v1"
+                                list="baseUrlSuggestions">
+                            <datalist id="baseUrlSuggestions">
+                                <option value="https://integrate.api.nvidia.com/v1"></option>
+                                <option value="https://api.openai.com/v1"></option>
+                                <option value="https://api.anthropic.com/v1"></option>
+                                <option value="https://api.moonshot.cn/v1"></option>
+                                <option value="https://api.deepseek.com"></option>
+                                <option value="https://openrouter.ai/api/v1"></option>
+                                <option value="https://generativelanguage.googleapis.com/v1beta"></option>
+                            </datalist>
+                            <small style="color:#888; display:block; margin-top:4px;">💡 留空使用供應商默認端點，或輸入自定義 Base
+                                URL</small>
+                        </div>
+                    </div>
+
+                    <!-- Antigravity OAuth 區塊 -->
+                    <div class="oauth-section">
+                        <div class="oauth-header">
+                            <h4>⭐ Antigravity 免費額度</h4>
+                            <span class="oauth-status" id="oauthStatus">未連接</span>
+                        </div>
+                        <p class="oauth-desc">透過 Antigravity Manager 登入 Google，使用免費額度</p>
+
+                        <button type="button" class="btn btn-google hidden" id="googleOAuthBtn">
+                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                <path fill="#4285F4"
+                                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                                <path fill="#34A853"
+                                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                                <path fill="#FBBC05"
+                                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" />
+                                <path fill="#EA4335"
+                                    d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                            </svg>
+                            <span>以 Google 帳戶登入</span>
+                        </button>
+                        <button type="button" class="btn btn-outline btn-sm" id="disconnectOAuth">解除連接</button>
+                        <div class="antigravity-notice"
+                            style="background:rgba(255,215,0,0.1); border:1px solid rgba(255,215,0,0.3); border-radius:8px; padding:12px; margin-top:10px; font-size:13px;">
+                            <strong>📢 使用前須知：</strong><br>
+                            需先啟動 <a href="https://antigravity.app" target="_blank" style="color:#ffd700;">Antigravity
+                                Manager</a> 應用程式
+                        </div>
+                    </div>
+
+                    <!-- 區域繞過設定 -->
+                    <div class="proxy-section">
+                        <div class="proxy-header">
+                            <h4>🌐 區域繞過設定</h4>
+                            <span class="proxy-status" id="proxyStatus">未啟用</span>
+                        </div>
+                        <p class="proxy-desc">香港地區用戶需使用 Antigravity 代理繞過區域限制</p>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label style="display:flex; align-items:center; gap:8px;">
+                                    <input type="checkbox" id="useProxyToggle">
+                                    <span>啟用代理繞過（推薦香港用戶）</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-row" id="proxyUrlRow">
+                            <div class="form-group full-width">
+                                <label for="proxyUrl">代理地址</label>
+                                <input type="text" id="proxyUrl" value="http://127.0.0.1:42781"
+                                    placeholder="Antigravity 本地代理">
+                                <small class="form-hint">確保已運行 Antigravity Manager 工具</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 設定導入導出 -->
+                    <div class="settings-io"
+                        style="margin-top:20px; padding-top:15px; border-top:1px solid rgba(255,255,255,0.1);">
+                        <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+                            <span style="color:#888; font-size:13px;">💾 設定備份：</span>
+                            <button type="button" class="btn btn-sm btn-outline" id="exportSettingsBtn">📤 導出
+                                JSON</button>
+                            <button type="button" class="btn btn-sm btn-outline" id="importSettingsBtn">📥 導入
+                                JSON</button>
+                            <input type="file" id="importFileInput" accept=".json" style="display:none;">
+                        </div>
+                        <small style="color:#666; display:block; margin-top:8px;">導出設定可備份您的 API 配置，導入後即可立即使用</small>
+                    </div>
+
+                    <!-- 底部按鈕 -->
+                    <div class="api-settings-actions">
+                        <button type="button" class="btn btn-outline" id="testApiConnection">測試連接</button>
+                        <button type="button" class="btn btn-primary" id="saveApiSettings">保存設定</button>
+                    </div>
+                </div>
+
+                <div class="report-form-wrapper">
+                    <form class="report-form home-form" id="homeReportForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="homeDebtorName">債務人名稱 <span class="required">*</span></label>
+                                <input type="text" id="homeDebtorName" placeholder="例：和記黃埔有限公司" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="homeIndustryInput">行業分類</label>
+                                <input type="text" id="homeIndustryInput" list="industryDatalist"
+                                    placeholder="不填則由 AI 自動判斷">
+                                <datalist id="industryDatalist">
+                                    <!-- 由 JS 動態填充 -->
+                                </datalist>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="homeLoanType">貸款性質</label>
+                                <select id="homeLoanType">
+                                    <option value="">請選擇</option>
+                                    <option value="bilateral">雙邊貸款</option>
+                                    <option value="syndicated">銀團貸款</option>
+                                    <option value="bond">債券投資</option>
+                                    <option value="trade">貿易融資</option>
+                                    <option value="project">項目融資</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="homeLoanAmount">貸款金額</label>
+                                <input type="text" id="homeLoanAmount" placeholder="例：5000萬美元">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="homeGuarantor">擔保人/母公司</label>
+                                <input type="text" id="homeGuarantor" placeholder="如有">
+                            </div>
+                            <div class="form-group">
+                                <label for="homeCollateral">押品</label>
+                                <input type="text" id="homeCollateral" placeholder="如有">
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-primary btn-generate" id="homeGenerateReport">
+                                <span class="btn-text">生成報告</span>
+                                <span class="btn-icon">✨</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- 學習路徑 -->
+            <div class="learning-path-section">
+                <h2 class="section-title">建議學習路徑</h2>
+                <div class="path-timeline">
+                    <div class="path-item">
+                        <div class="path-step">1</div>
+                        <div class="path-content">
+                            <h4>基礎認知</h4>
+                            <p>先瀏覽「貸後管理基礎」知識領域</p>
+                        </div>
+                    </div>
+                    <div class="path-item">
+                        <div class="path-step">2</div>
+                        <div class="path-content">
+                            <h4>實務學習</h4>
+                            <p>學習「實地走訪」及「財務分析」技術</p>
+                        </div>
+                    </div>
+                    <div class="path-item">
+                        <div class="path-step">3</div>
+                        <div class="path-content">
+                            <h4>特訓練習</h4>
+                            <p>完成每日10題特訓，鞏固知識</p>
+                        </div>
+                    </div>
+                    <div class="path-item">
+                        <div class="path-step">4</div>
+                        <div class="path-content">
+                            <h4>實戰應用</h4>
+                            <p>使用檢查清單，在走訪中實踐</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 知識庫頁面 -->
+        <section class="page" id="page-knowledge">
+            <div class="page-header">
+                <h1 class="page-title">📚 知識庫</h1>
+                <p class="page-desc">結構化貸後管理專業知識，隨時查閱</p>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" id="knowledgeSearch" placeholder="搜索知識點..." class="search-input">
+                <button class="search-btn">🔍</button>
+            </div>
+
+            <div class="knowledge-container">
+                <div class="knowledge-sidebar" id="knowledgeSidebar">
+                    <!-- 知識領域列表 -->
+                </div>
+                <div class="knowledge-content" id="knowledgeContent">
+                    <div class="knowledge-welcome">
+                        <div class="welcome-icon">📖</div>
+                        <h3>選擇一個知識領域開始學習</h3>
+                        <p>左側選擇領域，右側查看詳細內容</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特訓頁面 -->
+        <section class="page" id="page-drilling">
+            <div class="page-header">
+                <h1 class="page-title">🎯 Drilling 特訓</h1>
+                <p class="page-desc">情境式練習，培養實戰判斷力</p>
+            </div>
+
+            <!-- 特訓模式選擇 -->
+            <div class="drilling-modes" id="drillingModes">
+                <div class="mode-card" data-mode="quick">
+                    <div class="mode-icon">⚡</div>
+                    <h3>快速練習</h3>
+                    <p>隨機10題，測試綜合能力</p>
+                    <span class="mode-time">約 5 分鐘</span>
+                </div>
+                <div class="mode-card" data-mode="scenario">
+                    <div class="mode-icon">🎭</div>
+                    <h3>情境判斷</h3>
+                    <p>模擬實際工作場景決策</p>
+                    <span class="mode-time">約 10 分鐘</span>
+                </div>
+                <div class="mode-card" data-mode="redFlag">
+                    <div class="mode-icon">🚩</div>
+                    <h3>紅旗識別</h3>
+                    <p>訓練風險敏感度</p>
+                    <span class="mode-time">約 8 分鐘</span>
+                </div>
+                <div class="mode-card" data-mode="case">
+                    <div class="mode-icon">📋</div>
+                    <h3>案例分析</h3>
+                    <p>深度分析真實案例</p>
+                    <span class="mode-time">約 15 分鐘</span>
+                </div>
+                <div class="mode-card" data-mode="weakness">
+                    <div class="mode-icon">💪</div>
+                    <h3>弱項強化</h3>
+                    <p>針對錯題集中訓練</p>
+                    <span class="mode-time">依弱項數量</span>
+                </div>
+                <div class="mode-card" data-mode="review">
+                    <div class="mode-icon">🔄</div>
+                    <h3>間隔複習</h3>
+                    <p>基於遺忘曲線推送</p>
+                    <span class="mode-time">智能推薦</span>
+                </div>
+            </div>
+
+            <!-- 練習區域 -->
+            <div class="drilling-area hidden" id="drillingArea">
+                <div class="drilling-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="drillingProgress"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">0/10</span>
+                </div>
+
+                <div class="question-card" id="questionCard">
+                    <div class="question-header">
+                        <span class="question-type" id="questionType">情境判斷</span>
+                        <span class="question-difficulty" id="questionDifficulty">⭐⭐⭐</span>
+                    </div>
+                    <div class="question-content" id="questionContent">
+                        <!-- 題目內容動態載入 -->
+                    </div>
+                    <div class="question-options" id="questionOptions">
+                        <!-- 選項動態載入 -->
+                    </div>
+                    <div class="question-actions">
+                        <button class="btn btn-outline" id="skipBtn">跳過</button>
+                        <button class="btn btn-primary" id="submitBtn" disabled>確認答案</button>
+                    </div>
+                </div>
+
+                <!-- 答案解析 -->
+                <div class="answer-reveal hidden" id="answerReveal">
+                    <div class="answer-header" id="answerHeader">
+                        <!-- 正確/錯誤標示 -->
+                    </div>
+                    <div class="answer-explanation" id="answerExplanation">
+                        <!-- 解析內容 -->
+                    </div>
+                    <button class="btn btn-primary" id="nextBtn">下一題 →</button>
+                </div>
+            </div>
+
+            <!-- 練習結果 -->
+            <div class="drilling-result hidden" id="drillingResult">
+                <div class="result-card">
+                    <div class="result-icon" id="resultIcon">🎉</div>
+                    <h2 class="result-title" id="resultTitle">練習完成！</h2>
+                    <div class="result-stats">
+                        <div class="result-stat">
+                            <span class="stat-value" id="correctCount">0</span>
+                            <span class="stat-label">正確</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="stat-value" id="wrongCount">0</span>
+                            <span class="stat-label">錯誤</span>
+                        </div>
+                        <div class="result-stat">
+                            <span class="stat-value" id="accuracyRate">0%</span>
+                            <span class="stat-label">正確率</span>
+                        </div>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-outline" id="reviewWrongBtn">查看錯題</button>
+                        <button class="btn btn-primary" id="continueBtn">繼續練習</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 檢查清單頁面 -->
+        <section class="page" id="page-checklist">
+            <div class="page-header">
+                <h1 class="page-title">✅ 實戰檢查清單</h1>
+                <p class="page-desc">現場可用的數字化走訪清單</p>
+            </div>
+
+            <div class="checklist-container">
+                <div class="checklist-sidebar" id="checklistSidebar">
+                    <!-- 清單類型列表 -->
+                </div>
+                <div class="checklist-main" id="checklistMain">
+                    <div class="checklist-welcome">
+                        <div class="welcome-icon">📋</div>
+                        <h3>選擇一個檢查清單</h3>
+                        <p>左側選擇清單類型，右側執行檢查</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 進度追蹤頁面 -->
+        <section class="page" id="page-progress">
+            <div class="page-header">
+                <h1 class="page-title">📈 學習進度</h1>
+                <p class="page-desc">追蹤你的專業成長</p>
+            </div>
+
+            <div class="progress-dashboard">
+                <div class="dashboard-cards">
+                    <div class="dashboard-card">
+                        <div class="card-icon">📖</div>
+                        <div class="card-content">
+                            <span class="card-value" id="knowledgeProgress">0%</span>
+                            <span class="card-label">知識覆蓋率</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-card">
+                        <div class="card-icon">🎯</div>
+                        <div class="card-content">
+                            <span class="card-value" id="totalAnswered">0</span>
+                            <span class="card-label">已答題數</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-card">
+                        <div class="card-icon">✅</div>
+                        <div class="card-content">
+                            <span class="card-value" id="overallAccuracy">0%</span>
+                            <span class="card-label">整體正確率</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-card">
+                        <div class="card-icon">⏱️</div>
+                        <div class="card-content">
+                            <span class="card-value" id="totalTime">0h</span>
+                            <span class="card-label">學習時長</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 能力雷達圖 -->
+                <div class="radar-section">
+                    <h3 class="section-subtitle">能力圖譜</h3>
+                    <div class="radar-container">
+                        <canvas id="radarChart" width="400" height="400"></canvas>
+                    </div>
+                </div>
+
+                <!-- 弱項分析 -->
+                <div class="weakness-section">
+                    <h3 class="section-subtitle">弱項分析</h3>
+                    <div class="weakness-list" id="weaknessList">
+                        <!-- 動態載入弱項列表 -->
+                    </div>
+                </div>
+        </section>
+
+        <!-- 行業數據頁面 -->
+        <section class="page" id="page-industry-data">
+            <div class="page-header">
+                <h1 class="page-title">🏭 各行業貸後重點</h1>
+                <p class="page-desc">28個行業最新狀況分析及貸後風險監測要點</p>
+            </div>
+
+            <div class="industry-data-container">
+                <!-- 行業選擇區 - 多欄網格 -->
+                <div class="industry-selector" id="industrySelector">
+                    <div class="sidebar-header">
+                        <div class="search-bar sidebar-search">
+                            <input type="text" id="industrySearch" placeholder="搜索行業..." class="search-input">
+                            <button class="search-btn">🔍</button>
+                        </div>
+                    </div>
+                    <div class="industry-grid" id="industryList">
+                        <!-- 行業列表動態載入 -->
+                    </div>
+                </div>
+
+                <!-- 行業詳情區域 -->
+                <div class="industry-content" id="industryContent">
+                    <div class="industry-welcome">
+                        <div class="welcome-icon">📊</div>
+                        <h3>選擇一個行業查看貸後重點</h3>
+                        <p>上方選擇行業，下方查看詳細指標及監測要點</p>
+                        <div class="industry-stats">
+                            <div class="stat-badge">
+                                <span class="stat-num">29</span>
+                                <span class="stat-text">行業覆蓋</span>
+                            </div>
+                            <div class="stat-badge">
+                                <span class="stat-num">800+</span>
+                                <span class="stat-text">風險指標</span>
+                            </div>
+                            <div class="stat-badge">
+                                <span class="stat-num">5</span>
+                                <span class="stat-text">風險維度</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 報告生成工具 -->
+            <div class="report-generator-section" id="reportGeneratorSection">
+                <div class="section-header">
+                    <h3 class="section-subtitle">📝 風險評估報告生成器</h3>
+                    <button class="btn btn-outline" id="toggleReportForm">
+                        <span>展開</span>
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                </div>
+                <div class="report-form-container hidden" id="reportFormContainer">
+                    <form class="report-form" id="reportForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="debtorName">債務人名稱 <span class="required">*</span></label>
+                                <input type="text" id="debtorName" placeholder="例：和記黃埔有限公司" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="loanType">貸款性質</label>
+                                <select id="loanType">
+                                    <option value="">請選擇</option>
+                                    <option value="bilateral">雙邊貸款</option>
+                                    <option value="syndicated">銀團貸款</option>
+                                    <option value="bond">債券投資</option>
+                                    <option value="trade">貿易融資</option>
+                                    <option value="project">項目融資</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="loanAmount">貸款金額</label>
+                                <input type="text" id="loanAmount" placeholder="例：5000萬美元">
+                            </div>
+                            <div class="form-group">
+                                <label for="industrySelect">行業分類 <span class="required">*</span></label>
+                                <select id="industrySelect" required>
+                                    <option value="">請選擇行業</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="guarantor">擔保人/母公司</label>
+                                <input type="text" id="guarantor" placeholder="如有">
+                            </div>
+                            <div class="form-group">
+                                <label for="collateral">押品</label>
+                                <input type="text" id="collateral" placeholder="如有">
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-outline" id="previewReport">預覽報告</button>
+                            <button type="button" class="btn btn-primary" id="generateWord">
+                                <span>導出 Word</span>
+                                <span class="btn-icon">📄</span>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- 報告預覽彈窗 -->
+            <div class="report-preview-modal hidden" id="reportPreviewModal">
+                <div class="modal-overlay"></div>
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3>報告預覽</h3>
+                        <button class="modal-close" id="closePreview">✕</button>
+                    </div>
+                    <div class="modal-body" id="reportPreviewContent">
+                        <!-- 報告預覽內容 -->
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-outline" id="closePreviewBtn">關閉</button>
+                        <button class="btn btn-primary" id="downloadFromPreview">導出 Word</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部 -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>信貸智庫 © 2026 | 專業貸後管理學習平台</p>
+            <p class="footer-note">本系統僅供學習訓練用途，不構成任何業務指引</p>
+        </div>
+    </footer>
+
+    <!-- 載入腳本 -->
+    <script src="https://unpkg.com/docx@8.5.0/build/index.umd.js"></script>
+    <script src="https://unpkg.com/file-saver@2.0.5/dist/FileSaver.min.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/lang-toggle.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/knowledge.js"></script>
+    <script src="js/logger.js"></script>
+    <script src="js/drilling.js"></script>
+    <script src="js/checklist.js"></script>
+    <script src="js/progress.js"></script>
+    <script src="js/industry-data.js"></script>
+    <script src="js/industry-export.js"></script>
+    <script src="js/api-config.js"></script>
+    <script src="js/report-generator.js"></script>
+    <script src="js/app.js"></script>
+
+
+
+
+    <!-- Antigravity Manager OAuth -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const oauthBtn = document.getElementById('googleOAuthBtn');
+            const disconnectBtn = document.getElementById('disconnectOAuth');
+            const statusEl = document.getElementById('oauthStatus');
+
+            // 檢查已保存的登入狀態
+            const savedEmail = localStorage.getItem('riskMgr_oauthEmail');
+            if (savedEmail) {
+                updateOAuthStatus(true, savedEmail);
+            }
+
+            // 登入按鈕
+            if (oauthBtn) {
+                oauthBtn.addEventListener('click', async function () {
+                    try {
+                        // 檢查 Antigravity Manager 是否運行
+                        const health = await fetch('http://127.0.0.1:42781/health', {
+                            method: 'GET',
+                            mode: 'cors'
+                        }).catch(() => null);
+
+                        if (!health || !health.ok) {
+                            alert('請先啟動 Antigravity Manager 應用程式！\n\n' +
+                                '下載地址：https://antigravity.app');
+                            return;
+                        }
+
+                        // 打開 OAuth 視窗
+                        const oauthWindow = window.open(
+                            'http://127.0.0.1:42781/oauth/google?callback=' +
+                            encodeURIComponent(window.location.origin + '/riskmgt/oauth-callback.html'),
+                            'AntigravityOAuth',
+                            'width=500,height=600,left=200,top=100'
+                        );
+
+                        // 監聽消息
+                        window.addEventListener('message', function handler(event) {
+                            if (event.data && event.data.type === 'oauth_complete') {
+                                window.removeEventListener('message', handler);
+
+                                if (event.data.success) {
+                                    localStorage.setItem('riskMgr_oauthToken', event.data.token || '');
+                                    localStorage.setItem('riskMgr_oauthEmail', event.data.email || 'Google 用戶');
+                                    updateOAuthStatus(true, event.data.email);
+
+                                    // 自動選擇 Antigravity 供應商
+                                    document.getElementById('apiProvider').value = 'antigravity';
+                                } else {
+                                    alert('登入失敗：' + (event.data.error || '未知錯誤'));
+                                }
+                            }
+                        });
+
+                    } catch (err) {
+                        console.error('OAuth 錯誤:', err);
+                        alert('連接 Antigravity Manager 失敗');
+                    }
+                });
+            }
+
+            // 登出按鈕
+            if (disconnectBtn) {
+                disconnectBtn.addEventListener('click', function () {
+                    localStorage.removeItem('riskMgr_oauthToken');
+                    localStorage.removeItem('riskMgr_oauthEmail');
+                    updateOAuthStatus(false);
+                });
+            }
+
+            function updateOAuthStatus(connected, email = '') {
+                if (statusEl) {
+                    statusEl.textContent = connected ? email : '未連接';
+                    statusEl.classList.toggle('connected', connected);
+                }
+                if (disconnectBtn) {
+                    disconnectBtn.style.display = connected ? 'inline-block' : 'none';
+                }
+            }
+
+
+            // ========== 設定導入導出 ==========
+
+            // 導出設定
+            document.getElementById('exportSettingsBtn')?.addEventListener('click', function () {
+                const settings = {
+                    version: '1.0',
+                    exportDate: new Date().toISOString(),
+                    provider: localStorage.getItem('riskMgr_apiProvider') || '',
+                    model: localStorage.getItem('riskMgr_apiModel') || '',
+                    apiKey: localStorage.getItem('riskMgr_apiKey') || '',
+                    customUrl: localStorage.getItem('riskMgr_customApiUrl') || '',
+                    useProxy: localStorage.getItem('riskMgr_useProxy') || 'false',
+                    proxyUrl: localStorage.getItem('riskMgr_proxyUrl') || ''
+                };
+
+                const blob = new Blob([JSON.stringify(settings, null, 2)], { type: 'application/json' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'riskmgt-api-settings.json';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+
+                alert('設定已導出！');
+            });
+
+            // 導入設定
+            document.getElementById('importSettingsBtn')?.addEventListener('click', function () {
+                document.getElementById('importFileInput')?.click();
+            });
+
+            document.getElementById('importFileInput')?.addEventListener('change', function (e) {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = function (event) {
+                    try {
+                        const settings = JSON.parse(event.target.result);
+
+                        // 驗證設定格式
+                        if (!settings.version) {
+                            throw new Error('無效的設定檔案格式');
+                        }
+
+                        // 保存設定
+                        if (settings.provider) localStorage.setItem('riskMgr_apiProvider', settings.provider);
+                        if (settings.model) localStorage.setItem('riskMgr_apiModel', settings.model);
+                        if (settings.apiKey) localStorage.setItem('riskMgr_apiKey', settings.apiKey);
+                        if (settings.customUrl) localStorage.setItem('riskMgr_customApiUrl', settings.customUrl);
+                        if (settings.useProxy) localStorage.setItem('riskMgr_useProxy', settings.useProxy);
+                        if (settings.proxyUrl) localStorage.setItem('riskMgr_proxyUrl', settings.proxyUrl);
+
+                        // 更新 UI
+                        const providerSelect = document.getElementById('apiProvider');
+                        const modelInput = document.getElementById('apiModel');
+                        const apiKeyInput = document.getElementById('apiKey');
+                        const customUrlInput = document.getElementById('customApiUrl');
+                        const proxyToggle = document.getElementById('useProxyToggle');
+
+                        if (providerSelect && settings.provider) {
+                            providerSelect.value = settings.provider;
+                            providerSelect.dispatchEvent(new Event('change'));
+                        }
+                        if (modelInput && settings.model) modelInput.value = settings.model;
+                        if (apiKeyInput && settings.apiKey) apiKeyInput.value = settings.apiKey;
+                        if (customUrlInput && settings.customUrl) customUrlInput.value = settings.customUrl;
+                        if (proxyToggle && settings.useProxy) proxyToggle.checked = settings.useProxy === 'true';
+
+                        // 更新 API 配置狀態
+                        if (typeof ApiConfig !== 'undefined' && ApiConfig.loadSavedConfig) {
+                            ApiConfig.loadSavedConfig();
+                        }
+
+                        alert('設定已導入！供應商：' + (settings.provider || '未設定'));
+
+                    } catch (err) {
+                        console.error('導入失敗:', err);
+                        alert('導入失敗：' + err.message);
+                    }
+                };
+                reader.readAsText(file);
+
+                // 清空 input 以便重複導入同一檔案
+                e.target.value = '';
+            });
+
+            // 頁面載入時恢復保存的設定
+            (function loadSavedSettings() {
+                const provider = localStorage.getItem('riskMgr_apiProvider');
+                const model = localStorage.getItem('riskMgr_apiModel');
+                const apiKey = localStorage.getItem('riskMgr_apiKey');
+                const customBaseUrl = localStorage.getItem('riskMgr_customBaseUrl');
+                const useProxy = localStorage.getItem('riskMgr_useProxy');
+
+                const providerSelect = document.getElementById('apiProvider');
+                const modelInput = document.getElementById('apiModel');
+                const apiKeyInput = document.getElementById('apiKey');
+                const baseUrlInput = document.getElementById('customBaseUrl');
+                const proxyToggle = document.getElementById('useProxyToggle');
+
+                if (providerSelect && provider) {
+                    providerSelect.value = provider;
+                    // 觸發 change 事件
+                    setTimeout(() => providerSelect.dispatchEvent(new Event('change')), 100);
+                }
+                if (modelInput && model) modelInput.value = model;
+                if (apiKeyInput && apiKey) apiKeyInput.value = apiKey;
+                if (baseUrlInput && customBaseUrl) baseUrlInput.value = customBaseUrl;
+                if (proxyToggle && useProxy) proxyToggle.checked = useProxy === 'true';
+            })();
+
+            // 設定變更時自動保存
+            ['apiProvider', 'apiModel', 'apiKey', 'customBaseUrl'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.addEventListener('change', function () {
+                        localStorage.setItem('riskMgr_' + id, this.value);
+                    });
+                    el.addEventListener('input', function () {
+                        localStorage.setItem('riskMgr_' + id, this.value);
+                    });
+                }
+            });
+
+            // 供應商變更時自動填入默認 Base URL
+            const providerBaseUrls = {
+                'gemini': 'https://generativelanguage.googleapis.com/v1beta',
+                'openai': 'https://api.openai.com/v1',
+                'claude': 'https://api.anthropic.com/v1',
+                'deepseek': 'https://api.deepseek.com/v1',
+                'nvidia': 'https://integrate.api.nvidia.com/v1',
+                'kimi': 'https://api.moonshot.cn/v1',
+                'openrouter': 'https://openrouter.ai/api/v1',
+                'antigravity': 'http://127.0.0.1:42781/v1',
+                'custom': ''
+            };
+
+            document.getElementById('apiProvider')?.addEventListener('change', function () {
+                const baseUrlInput = document.getElementById('customBaseUrl');
+                if (baseUrlInput && providerBaseUrls[this.value] !== undefined) {
+                    // 如果用戶沒有自定義，則填入默認值
+                    const savedBaseUrl = localStorage.getItem('riskMgr_customBaseUrl');
+                    if (!savedBaseUrl || savedBaseUrl === providerBaseUrls[localStorage.getItem('riskMgr_apiProvider') || '']) {
+                        baseUrlInput.value = providerBaseUrls[this.value];
+                        localStorage.setItem('riskMgr_customBaseUrl', providerBaseUrls[this.value]);
+                    }
+                }
+            });
+
+            document.getElementById('useProxyToggle')?.addEventListener('change', function () {
+                localStorage.setItem('riskMgr_useProxy', this.checked ? 'true' : 'false');
+            });
+
+
+            // 自定義 API 設定顯示控制
+            const providerSelect = document.getElementById('apiProvider');
+            if (providerSelect) {
+                providerSelect.addEventListener('change', function () {
+                    const customSettings = document.getElementById('customApiSettings');
+                    if (customSettings) {
+                        customSettings.classList.toggle('hidden', this.value !== 'custom');
+                    }
+                });
+            }
+        });
+    </script>
+
+    <!-- LogSheet Pro 日誌系統 -->
+    <script src="js/logger.js"></script>
+    <script src="js/log-viewer.js"></script>
+
+    <!-- LogSheet 浮動開啟按鈕 -->
+    <button id="logsheetToggle" onclick="window.LogSheetViewer && window.LogSheetViewer.toggle()" style="position:fixed; bottom:20px; right:20px; width:50px; height:50px; border-radius:50%; 
+               background:linear-gradient(135deg, #f0d875, #e6c45a); border:none; cursor:pointer;
+               box-shadow:0 4px 15px rgba(240,216,117,0.4); z-index:99998; font-size:20px;
+               transition:all 0.3s; display:flex; align-items:center; justify-content:center;"
+        onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'"
+        title="開啟 LogSheet Pro">📋</button>
+
+</body>
+
+</html>

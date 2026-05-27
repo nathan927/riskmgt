@@ -1,0 +1,10 @@
+# API settings containing credentials
+riskmgt-api-settings.json
+
+# Local research and temp files
+_research/
+.DS_Store
+Thumbs.db
+node_modules/
+dist/
+build/

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API設定 | Risk-Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top-nav">
+    <div class="brand">
+      <span class="brand-mark">RM</span>
+      <div>
+        <div class="brand-title">Risk-Manager</div>
+        <div class="brand-subtitle">API與OAuth中心</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">首頁</a>
+      <a href="industry-directory.html">行業資料庫</a>
+      <a href="risk-manager.html">風控評估</a>
+      <a class="active" href="settings.html">API設定</a>
+      <button class="theme-toggle" type="button">切換至深色</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="page-header">
+      <div>
+        <div class="breadcrumb">設定中心 / API與OAuth</div>
+        <h1>API設定與模型配額</h1>
+        <p>支援主流中美模型，包含 Gemini 3 Pro / Gemini 3 Pro Image / Opus 等。</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>AI API金鑰管理</h2>
+        <div class="subtext">所有金鑰僅保存在瀏覽器本地 storage</div>
+      </div>
+      <form id="apiForm" class="form-grid">
+        <div class="field">
+          <label>選擇供應商</label>
+          <select id="providerSelect"></select>
+        </div>
+        <div class="field">
+          <label>API Base URL</label>
+          <input id="baseUrlInput" type="text" />
+        </div>
+        <div class="field full">
+          <label>API Key</label>
+          <input id="apiKeyInput" type="password" placeholder="輸入 API Key" />
+        </div>
+        <div class="field">
+          <label>預設模型</label>
+          <select id="modelSelect"></select>
+        </div>
+        <div class="field">
+          <label>溫度</label>
+          <input id="temperatureInput" type="number" min="0" max="2" step="0.1" />
+        </div>
+        <div class="field full">
+          <button class="btn primary" type="submit">保存設定</button>
+        </div>
+      </form>
+      <div id="apiStatus" class="status"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Antigravity OAuth 登入</h2>
+        <div class="subtext">支援 OAuth 登入與 token 管理</div>
+      </div>
+      <div class="oauth-grid">
+        <div>
+          <p>點擊連接以啟用 Antigravity OAuth。成功後可在此管理 token。</p>
+          <div class="field" style="margin-top:12px;">
+            <label>OAuth 回調地址</label>
+            <input id="oauthCallbackUrl" type="text" readonly />
+            <div class="status">請將此地址配置為 Antigravity OAuth Redirect URI</div>
+          </div>
+          <div class="oauth-actions">
+            <button class="btn primary" id="oauthConnectBtn">連接 Antigravity</button>
+            <button class="btn ghost" id="oauthDisconnectBtn">解除連接</button>
+          </div>
+        </div>
+        <div class="field">
+          <label>OAuth Token</label>
+          <input id="oauthTokenInput" type="text" placeholder="貼上授權 token" />
+          <button class="btn ghost" id="saveTokenBtn">保存 Token</button>
+          <div id="oauthStatus" class="status"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Gemini / Opus 配額管理</h2>
+        <div class="subtext">自定義配額並追蹤使用量</div>
+      </div>
+      <div class="quota-grid" id="quotaGrid"></div>
+      <div class="quota-actions">
+        <button class="btn ghost" id="resetUsageBtn">重置本月使用量</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>Risk-Manager 設定中心</div>
+    <div>多模型、多金鑰、可控配額</div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script type="module" src="js/settings.js"></script>
+</body>
+</html>
+
+
